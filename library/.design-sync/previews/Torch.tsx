@@ -13,17 +13,15 @@ export function FloorAndWall() {
   );
 }
 
-/** Wall sconces along a long west wall, plus floor torches on a walkway. */
+/** Wall sconces on a west wall, plus a floor torch beside them. */
 export function WallSconces() {
   return (
-    <Structure name="Wall sconces" size={[4, 4, 9]} viewHeight={260}>
-      <Fill block="minecraft:cobblestone@0" from={[0, 0, 0]} to={[3, 0, 8]} />
-      <Fill block="minecraft:cobblestone@0" from={[0, 1, 0]} to={[0, 3, 8]} />
+    <Structure name="Wall sconces" size={[3, 4, 5]} viewHeight={300}>
+      <Fill block="minecraft:cobblestone@0" from={[0, 0, 0]} to={[2, 0, 4]} />
+      <Fill block="minecraft:cobblestone@0" from={[0, 1, 0]} to={[0, 3, 4]} />
       <Torch at={[1, 2, 1]} on="west" />
-      <Torch at={[1, 2, 4]} on="west" />
-      <Torch at={[1, 2, 7]} on="west" />
-      <Torch at={[3, 1, 2]} />
-      <Torch at={[3, 1, 6]} />
+      <Torch at={[1, 2, 3]} on="west" />
+      <Torch at={[2, 1, 2]} />
     </Structure>
   );
 }
